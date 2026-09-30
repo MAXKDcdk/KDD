@@ -1,0 +1,12 @@
+设计一个 4 位同步加法计数器，posedge clk 更新，高电平同步复位，enable=1 时加 1。
+
+接口必须为：
+module counter4 (
+    input wire clk,
+    input wire reset,
+    input wire enable,
+    output reg [3:0] count
+);
+
+reset=1 时，在时钟上升沿将 count 清零，复位优先于 enable。
+reset=0 且 enable=0 时保持 count；加法按模 16 回绕。

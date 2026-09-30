@@ -1,0 +1,8 @@
+设计一个可综合的 4 位移位寄存器。
+模块名必须为 top_module，端口如下：
+input clk;
+input reset;
+input data_in;
+output reg [3:0] data_out;
+在 posedge clk 更新。reset 为高电平同步复位，复位后 data_out=0。
+reset=0 时每拍左移一位，丢弃原最高位，data_in 进入最低位。

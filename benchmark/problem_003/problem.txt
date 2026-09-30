@@ -1,0 +1,11 @@
+设计一个可综合的简单 FSM 状态机。
+模块名必须为 top_module，端口如下：
+input clk;
+input reset;
+input in;
+output reg out;
+在 posedge clk 更新状态。reset 为高电平同步复位，复位状态为 S0，复位优先于输入。
+在 S0 中，如果 in=1 则进入 S1，否则保持 S0。
+在 S1 中，如果 in=0 则回到 S0，否则保持 S1。
+out=1 当且仅当当前状态为 S1；在 S0 中 out=0。
+输入在时钟边沿之间变化时，不能直接改变 out，输出只由当前状态决定。

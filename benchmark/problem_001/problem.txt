@@ -1,0 +1,8 @@
+设计一个可综合的 4 位同步加法计数器。
+模块名必须为 top_module，端口如下：
+input clk;
+input reset;
+input enable;
+output reg [3:0] count;
+在 posedge clk 更新。reset 为高电平同步复位，优先于 enable，复位后 count=0。
+reset=0 且 enable=1 时 count 加 1，按模 16 回绕；enable=0 时保持。
